@@ -99,4 +99,67 @@ The filesystem is synched and the target device is ejected. You can now remove t
 
 ![Screen 11](images/screen11.jpg)
 
-Congratulations, you have created the linuxroot filesystem. One task remains & you will be booting into PicUntu !!
+Congratulations, you have created the linuxroot filesystem. One task remains & you will be booting into PicUntu!
+
+###Upgrading your PicUntu installation to RC3
+
+###You Will Need
+
+1. The RC3 modules tarball, available here: http://download.g8.net/picuntu/modules-3.0.8-alok-RC3.tgz
+2. The PicuntuRC3KernelInstaller archive, which contains all 3 RC3 kernels, the RC2 kernel and a stock Android recovery image as well.
+3. An RK3066 based Mini PC running PicUntu 0.9 RC2.
+4. A monitor or TV with an available HDMI input port.
+5. A USB mouse.
+6. A Desktop PC (preferably) Running Windows XP or higher.
+7. An OTG cable as appropriate for your device. The MK808 uses a USB A to mini USB cable, while the UG802 and MK802 III use a USB A to micro USB cable.
+
+###Step by Step Instructions
+
+1. Boot up PicUntu RC2 and launch your internet browser. Download the modules file from the link listed above. Either save it directly to the / folder or copy it to / after downloading.
+2. Launch a Terminal session, running as root.
+3. Change your working directory to / and untar the modules.
+<pre><code>cd /
+tar -xzfv modules-3.0.8-alok-RC3.tgz -C /lib/modules</code></pre>
+4. Rename an incorrectly named folder and sync the filesystem:
+<pre><code>mv /lib/modules/modules /lib/modules/3.0.8-alok+
+sync
+sync</code></pre>
+5. Shut down PicUntu and remove power once screen goes blank.
+<pre><code>shutdown now -h</code></pre>
+6. Follow the steps here to flash your desired RC3 kernel, continue with step 7.
+7. Now that you have installed the RC3 kernel, let's boot into it. Power the system up, it will go into Android. Open up an Android terminal session. Type the following commands:
+<pre><code>su reboot
+recovery</code></pre>
+8. The system will now boot into the RC3 kernel. Login as root/12qwaszx. Launch a terminal session. Type the following commands:
+<pre><code>depmod -a
+echo 0 > /proc/sys/kernel/hung_task_timeout_secs</code></pre>
+9. Now reboot the system to Android and then back to PicUntu. Congratulations, you have now completed all the required steps. PicUntu 0.9 RC3 and it's required modules are now installed and registered. The remaining steps are optional. They involve installing cpufreq support and a utility called conky that can display your CPU utilization in real time.
+10. First download and install cpufrequtils from the repository.
+<pre><code>apt-get install cpufrequtils</code></pre>
+11. (optional and if using GUI) Now, download and install the conky system monitor from the repository, then launch it.
+<pre><code>apt-get install conky conky -d</code></pre>
+
+###Tips/Warning
+
+If you have added any modules to PicUntu RC2 - they will NOT work in RC3, you will need to let Alok know, what specific module you have compiled. Either, he can compile them for you, or you would need to recompile them with the new source, or /proc/config.gz
+
+1. Note: Despite the warnings below regarding potential overheating of your CPU with the cpufrequtils installed, several people who have installiied RC3 (including myself) report that the cores are still never exceeding 1.2 Ghz per core. The cpufrequtils will allow you to set a minimum and maximum clock rate, but setting the minimum above 1.2 Ghz, simply results in a speed of 1.2 Ghz. The following comments and example cpufrequtil commands were posted by Alok when the RC3 kernels and modules were posted.
+2. The default cpufreq governor is set to PERFORMANCE - which means, it would try to run at 1.6GHz. At this speed, without heatsink - your device can very quickly run up to very high temperatures... This is very true !!!
+3. Keep an eye out for system temperature with (in degree celcius)
+<pre><code>cat /sys/module/tsadc/parameters/temp* | cut -d " " -f1,2</code></pre>
+4. Some useful cpufreq commands, Setting up governors (I assure you, you WILL burn your device, if you do NOT know, how to use the cpufreq effectively) To set cpu governor as userspace (You can directly force cpu speed ONLY with this governor)
+<pre><code>cpufreq-set -g userspace #if you want direct control of the cpu speed
+cpufreq-set -g ondemand # safest
+cpufreq-set -g conservative # least power consumption</code></pre>
+5.To get a list of speeds you can set
+<pre><code>cpufreq-info -s</code></pre>
+6. To set max frequency (only userspace)
+<pre><code>cpufreq-set -u <freq></code></pre>
+7. Min frequency
+<pre><code>cpufreq-set -d <freq></code></pre>
+8. Current speed
+<pre><code>cpuf req-info -w</code></pre>
+9. Current settings
+<pre><code>cpufreq-info -o</code></pre>
+
+
