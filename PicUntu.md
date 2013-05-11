@@ -57,7 +57,7 @@ chmod +x pre-picuntu.sh
 
 Pre-picuntu begins with the following dialog.
 
-!(images/screen1.jpg)
+![Screen 1](images/screen1.jpg)
 
 If you answer no, pre-picuntu.sh will download the linuxroot tarball for you. If you answer yes, tell pre-picuntu.sh where the tarball is:
 
