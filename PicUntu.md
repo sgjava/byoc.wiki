@@ -21,7 +21,7 @@ PicUntu Linux is a Ubuntu linux distro specifically designed for Mini PC's that 
 
 This section covers using the pre-picuntu.sh script to create the linuxroot filesystem on your target media. This is the recommended method.
 
-You will need:
+###You will need
 
 1. A MicroSD that is 4 GB or larger in size. Any data that was stored on the MicroSD beforehand will be wiped clean by this process. A larger MicroSD will give you more available space for applications and data post install, but you would likely be surprised how many packages you can install to even a 4 GB MicroSD.
 2. The latest linuxroot .tgz file from the PicUntu site. You may download the image here: http://download.g8.net/picuntu/picuntu-linuxroot-0.9-RC2.2.tgz
