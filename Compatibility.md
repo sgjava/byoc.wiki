@@ -2,6 +2,7 @@
 
 
 |Device Name 	 |Manufacturer 	|Released 	|NAND flash 	|Wifi Chipset 	|Bluetooth Chipset 	|Special notes                                           |
+| -------------- | ------------ | --------- | ------------- | ------------- | ----------------- | ------------------------------------------------------ |
 |UG802 	         |Ugoos 	    |May, 2012 	|4 GB 	        |Realtek 8188eus|none 	            |Officially supported                                    |
 |MK808 	         |OEM 	        |Sep, 2012 	|4-8 GB 	    |Broadcom 4329 	|none 	            |Officially supported                                    |
 |MK802 III 	     |RikoMagic 	|Oct, 2012 	|4-8 GB 	    |Realtek 8188eus|none 	            |Officially supported                                    |
