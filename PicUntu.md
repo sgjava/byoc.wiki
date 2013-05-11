@@ -56,3 +56,47 @@ chmod +x pre-picuntu.sh
 ./pre-picuntu.sh</code></pre>
 
 Pre-picuntu begins with the following dialog.
+
+!(images/screen1.jpg)
+
+If you answer no, pre-picuntu.sh will download the linuxroot tarball for you. If you answer yes, tell pre-picuntu.sh where the tarball is:
+
+scrn02
+
+Select your device. If you have a RikoMagic MK802 III, select UG802
+
+scrn03
+
+Select how you will connect to the internet.
+
+scrn04
+
+Enter AP SSID and password, if you selected wifi.
+
+scrn05
+
+Enter the device name we determined earlier here.
+
+scrn06
+
+pre-picuntu.sh confirms all settings.
+
+scrn07
+
+The device to be formatted is detailed. Make sure it is a MicroSD or USB drive and not your hard disk.
+
+scrn08
+
+The selected device is formatted as ext4, wiping out any pre-existing partitions or data.
+
+scrn09
+
+The linuxroot tarball is extracted to the selected device.
+
+scrn10
+
+The filesystem is synched and the target device is ejected. You can now remove the MicroSD and put it aside.
+
+scrn11
+
+Congratulations, you have created the linuxroot filesystem. One task remains & you will be booting into PicUntu !!
