@@ -24,3 +24,11 @@
 Type one of the commands above that corresponds to the kernel version you want to install and press enter. The console should confirm that the mode has been set.
 3. On your Windows PC, browse to the folder where you extracted PicuntuRC3KernelInstaller.rar and double click on RKAndroidTool.exe.
 4. The Tool will launch. The initial screen should resemble this: The image path may differ, depending on the command you ran in step 2.
+![Tool](images/PicKernInstRC3.png)
+5. Connect your devices HDMI out to an HDMI monitor or TV.
+6. Connect a mouse of some sort to the full-sized USB port on your device.
+7. Connect one end of the USB cable to a fully powered USB port on the Windows system. Connect the other end of the cable to the appropriate port on your device (on most devices, it will be labeled OTG).
+8. Your device should now begin to boot up. The PC's USB bus will be the sole source of power to your device during this process.
+9. Once the device boots up we need to change a couple of settings so the Tool will detect it. Using the mouse we connected to the device, navigate to Settings, then click on USB in the left panel. You will see an unchecked checkbox in the right panel with the caption Connect to PC. Check this box. Your Windows PC may indicate New Hardware Found, but there is no need to install any drivers yet.
+10. Take a look at the very bottom of the Tool dialog--If it says "Found RKAndroid Mass Storage USB", then you are ready to take the device into Boot Loader mode. Skip to Step 12. If it still says "RKAndroid rock USB not detected" then proceed to the next step.
+11. We need to change the state of the USB storage, so the Tool will detect it. On your device, go to Developer Settings. Uncheck USB debugging, if it is checked. Now go to Storage. In the upper right corner of the screen you will see a 3 dotted colon. Click on it and then click USB computer connection. Regardless of what is checked here, you will need to change the state at least once and end up with Mass Storage checked. If Mass Storage is already checked, you will need to click on Media Device (MTP) and then back to Mass Storage. The Tool should now indicate "Found RKAndroid Mass Storage USB". 
