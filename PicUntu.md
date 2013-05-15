@@ -103,6 +103,10 @@ Congratulations, you have created the linuxroot filesystem. One task remains & y
 
 ###Upgrading your PicUntu installation to RC3
 
+* [Supported Network Devices](wiki/Network)
+* [PicUntu Compatibility Matrix for Selected RK3066 based Devices](wiki/Compatibility)
+* All referenced files can be found in [BYOC project](https://github.com/sgjava/byoc/tree/master/picuntu)
+
 ###You Will Need
 
 1. The RC3 modules tarball, available here: http://download.g8.net/picuntu/modules-3.0.8-alok-RC3.tgz
@@ -158,7 +162,7 @@ cpufreq-set -g conservative # least power consumption</code></pre>
 7. Min frequency
 <pre><code>cpufreq-set -d <freq></code></pre>
 8. Current speed
-<pre><code>cpuf req-info -w</code></pre>
+<pre><code>cpufreq-info -w</code></pre>
 9. Current settings
 <pre><code>cpufreq-info -o</code></pre>
 
