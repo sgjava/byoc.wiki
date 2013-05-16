@@ -18,7 +18,7 @@ going to use here.
     * [MK808 "all models" Finless 1.7](http://tabletrepublic.com/forum/mk808/mk808-all-models-finless-1-7-a-4019.html)
     * Also in the [repo](https://github.com/sgjava/byoc/tree/master/mk808-finless)
     * Extract zip file on Windows PC and read README FIRST.TXT
-3. Install [PicUntu 0.9 RC3](PicUntu)    
+3. Install PicUntu 0.9 RC3    
     * Follow [Install](PicUntu) directions
     * When complete reboot into using terminal with original ROM or Reboot app in Finless Rom (use bootloader option)
     * Make sure networking is working (ping gateway, etc.)
