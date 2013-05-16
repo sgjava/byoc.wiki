@@ -15,8 +15,9 @@ for a fraction of an IP based equivalent.
 video. Once network services are restored the video files can be transferred
 via email, SCP, etc.
 * Distributed processing saves you from having a system powerful enough to
-capture all of your cameras video streams and process them. The camera can
+capture all of your camera's video streams and process them. The camera can
 run the same software as a full size system, so in essence you do not need
 a central PC.
 * Based on a popular Linux distribution allows easy customization instead
-of the crappy Chinese software on most cheap IP based cameras.
+of the crappy Chinese software on most cheap IP based cameras. You can even
+load a GUI desktop for management if desired.
