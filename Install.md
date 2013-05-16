@@ -17,5 +17,16 @@ own!
     * Follow [Install](PicUntu) directions
     * When complete reboot into using terminal with original ROM or Reboot app in Finless Rom (use bootloader option)
     * Make sure networking is working (ping gateway, etc.)
-4. 
+4. Test camera under PicUntu
+    * SSH into Mini PC
+    * `lsusb`
+        * You should see something like:
+        <pre><code>Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+        Bus 002 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+        Bus 002 Device 002: ID 03f0:a707 Hewlett-Packard</code></pre>
+        * Note "Hewlett-Packard"is my camera
+    * Add user
+        
+         
+
 
