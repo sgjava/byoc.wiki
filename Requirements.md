@@ -21,6 +21,10 @@ mini PC and any USB devices you are connecting to it. A typical laptop is not up
 task. (Here I used a Windows XP SP3 VirtualBox guest under an Ubuntu 12.04 Desktop)
 * A linux based PC or PC that can be booted into linux via dual boot or Live CD boot. (
 I used my Ubuntu Desktop for this)
+* A USB Mouse and Keyboard to controll Mini PC.
+* A UVC compatible USB webcam. See [Skype on MK808, UG802, MX1, Neo G4 and MK802 III – Androydz.com](http://www.androydz.com/skype-on-android-mini-pc) for
+a list of cameras. (I used a HP Webcam HD-2200 for testing). USB cameras can be funky under
+Linux, so stick to one that someone has reported working or you risk compatibility issues.
 * An internet connection, in order to download the 2 required files to complete this process
 and also to allow picuntu-da-server.sh to download packages once the Picuntu install is
 running on your device. (These are all in the GitHub [repo](https://github.com/sgjava/byoc/tree/master/picuntu))
