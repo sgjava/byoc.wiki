@@ -35,7 +35,8 @@ running on your device. (These are all in the GitHub [repo](https://github.com/s
 
 You can get most of the hardware shipped from the US, but some of the optional hardware
 I bought off of ebay from Chinese retailers. ePacket shipping usually takes a couple
-of weeks and you can track it. Some other free shipping comes 
+of weeks and you can track it. Some other free shipping comes within a month. Be careful
+to check the shipping method.
 
 * MK808 ~$40-$50 US
     * [SMini Computer,1080P Dual-core Android 4.1 TV Box MK808 Mini PC RK3066 1GB DRR3+8GB Nand Flash](http://www.amazon.com/Computer-Dual-core-Android-RK3066-ownshop/dp/B009PJ3AZ4)
