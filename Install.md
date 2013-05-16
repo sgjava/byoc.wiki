@@ -5,7 +5,7 @@ painless and hard to screw up, but if you do brick your Mini PC your on your
 own!
 
 I had problems using mjpg-streamer, uvccapture, fswebcam which return
-__VIDIOC_DQBUF: Invalid argument__ or something similar. cheese, gstreamer
+__VIDIOC_DQBUF: Invalid argument__ or something similar. Cheese, gstreamer
 and vlc player (cvlc) worked. gstreamer worked the best, so that's what we are
 going to use here.
 
@@ -47,9 +47,14 @@ going to use here.
     * SSH in as user you just created
     * Get camera information
         * `export GST_DEBUG="*v4l2*:5"`
-        * `gst-launch-1.0 -v v4l2src num-buffers=1 ! fakesink`
-        
-        
-         
-
-
+        * `gst-launch-1.0 -v v4l2src num-buffers=1 ! fakesink&>debug.txt`
+        * `nano debug.txt`
+        * We are interested in:
+        <pre><code>getting src format enumerations
+        got 6 format(s):
+           YUYV
+           MJPG
+           YU12 (emulated)
+           YV12 (emulated)
+           BGR3 (emulated)
+           RGB3 (emulated)</code></pre>
