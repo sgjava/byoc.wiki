@@ -37,7 +37,8 @@ I bought off of ebay from Chinese retailers. ePacket shipping usually takes a co
 of weeks and you can track it. Some other free shipping comes 
 
 * MK808 ~$40-$50 US
-
+    * [SMini Computer,1080P Dual-core Android 4.1 TV Box MK808 Mini PC RK3066 1GB DRR3+8GB Nand Flash](http://www.amazon.com/Computer-Dual-core-Android-RK3066-ownshop/dp/B009PJ3AZ4)
+    
 ![MK808](images/mk808-2.png)
 ![MK808](images/mk808-5.png)
 
@@ -54,6 +55,13 @@ different class as long as it's compatible with your Mini PC)
 
 * Output 5V DC 2A USB Charger Adapter Supply Wall Home supply US ~$5-S10 US (This is handy
 when you need more juice for devices attached to the Mini PC. I am however testing with a
-headless Mini PC with just power and UCB camera attached)
+headless Mini PC with just power and USB camera attached)
 
 ![Charger](images/2apower.jpg)
+
+* USB Slim Cooling Cooler Fan for PS2 Playstation Console ~$3-$5 US (This is in case I wan to over
+clock the Mini PC or run full throttle all the time)
+
+![Charger](images/2apower.jpg)
+
+
