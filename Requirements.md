@@ -32,11 +32,16 @@ running on your device. (These are all in the GitHub [repo](https://github.com/s
 
 ### Hardware to purchase
 
-* MK808 ~ $40-$50 US
+* MK808 ~$40-$50 US
 
 ![MK808](images/mk808-2.png)
 ![MK808](images/mk808-5.png)
 
-* USB Camera ~ $10-$20 US (for a cheap high definition starter camera)
+* UVC compatible USB Camera ~$10-$20 US (for a cheap high definition starter camera)
 
 ![Webcam](images/webcam.jpg)
+
+* 32G microSDHC Class 6 Memory Card ~$20-$30 US
+
+![microSDHC](images/micro-sdhc.jpg)
+
