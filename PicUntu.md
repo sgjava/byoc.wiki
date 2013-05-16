@@ -15,7 +15,6 @@ PicUntu Linux is a Ubuntu linux distro specifically designed for Mini PC's that 
 5. A windows based PC, preferably a desktop PC, as laptop PC's usually have underpowered USB buses. The USB bus of the Windows PC will need to provide All power required by both the mini PC and any USB devices you are connecting to it. A typical laptop is not up to this task.
 6. A linux based PC or PC that can be booted into linux via dual boot or Live CD boot.
 7. An internet connection, in order to download the 2 required files to complete this process and also to allow picuntu-da-server.sh to download packages once the Picuntu install is running on your device.
-8. Some patience, as this project is very new and still in the alpha stage. However, I think you will be pleasantly surprised at how smoothly it runs already.
 
 ###Creating the linuxroot filesystem using pre-picuntu.sh
 
