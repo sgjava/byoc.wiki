@@ -4,6 +4,11 @@ You assume all the risks that come with flashing an Android device. It's very
 painless and hard to screw up, but if you do brick your Mini PC your on your
 own!
 
+I had problems using mjpg-streamer, uvccapture, fswebcam which return
+__VIDIOC_DQBUF: Invalid argument__ or something similar. cheese, gstreamer
+and vlc player (cvlc) worked. gstreamer worked the best, so that's what we are
+going to use here.
+
 1. Test USB camera under original ROM 
     * Boot up Mini PC with original ROM and configure your Google account
     * Download camera app if your ROM doesn't have one
@@ -38,6 +43,11 @@ own!
         gstreamer1.0-plugins-ugly \
         gstreamer1.0-plugins-bad \
         gstreamer1.0-libav</code></pre>
+    * reboot
+    * SSH in as user you just created
+    * Get camera information
+        * `export GST_DEBUG="*v4l2*:5"`
+        * `gst-launch-1.0 -v v4l2src num-buffers=1 ! fakesink`
         
         
          
