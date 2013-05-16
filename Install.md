@@ -9,7 +9,7 @@ own!
     * Download camera app if your ROM doesn't have one
     * Plug in your camera and take a picture
     * If that worked then there's a good chance it will work under PicUntu!
-2. Install Finless 1.7 ROM on MK808. If you have another Mini PC check for Finless on that version (you can skip to step 3, but Finless makes the reboot process easier)
+2. Install Finless 1.7 ROM on MK808. If you have another Mini PC model check for Finless on that model (you can skip to step 3, but Finless makes the reboot process easier)
     * [MK808 "all models" Finless 1.7](http://tabletrepublic.com/forum/mk808/mk808-all-models-finless-1-7-a-4019.html)
     * Also in the [repo](https://github.com/sgjava/byoc/tree/master/mk808-finless)
     * Extract zip file on WIndows PC and read README FIRST.TXT
