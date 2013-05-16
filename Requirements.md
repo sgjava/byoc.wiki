@@ -1,4 +1,4 @@
-## Requirements
+## Hardware Requirements
 
 Before getting started make sure you have the required hardware. The devices vary
 depending on the vendor you buy it from. All the testing I did was on a MK808 I
@@ -30,10 +30,13 @@ Linux, so stick to one that someone has reported working or you risk compatibili
 and also to allow picuntu-da-server.sh to download packages once the Picuntu install is
 running on your device. (These are all in the GitHub [repo](https://github.com/sgjava/byoc/tree/master/picuntu))
 
+### Hardware to purchase
+
 * MK808 ~ $40-$50 US
 
 ![MK808](images/mk808-2.png)
+![MK808](images/mk808-5.png)
 
-![MK808 Inside](images/mk808-3.png)
+* USB Camera ~ $10-$20 US (for a cheap high definition starter camera)
 
-![MK808 Inside](images/mk808-4.png)
+![Webcam](images/webcam.jpg)
