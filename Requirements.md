@@ -6,5 +6,5 @@ bought on Amazon. Check the compatibility page below and make sure you buy one
 with a supported wifi chipset.
 
 * RK3066 based Mini PC
-    * [PicUntu Compatibility Matrix for Selected RK3066 based Devices](wiki/Compatibility)
-    * [Supported Network Devices](wiki/Network)
+    * [PicUntu Compatibility Matrix for Selected RK3066 based Devices](Compatibility)
+    * [Supported Network Devices](Network)
