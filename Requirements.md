@@ -5,6 +5,22 @@ depending on the vendor you buy it from. All the testing I did was on a MK808 I
 bought on Amazon. Check the compatibility page below and make sure you buy one
 with a supported wifi chipset.
 
-* RK3066 based Mini PC
+* RK3066 based Mini PC. (I used the built in wifi)
     * [PicUntu Compatibility Matrix for Selected RK3066 based Devices](Compatibility)
     * [Supported Network Devices](Network)
+* A monitor or TV with an available HDMI input (I used an Atrix Lapdock
+* An OTG USB cable appropriate for your device. For the Windows PC side we need a full
+size USB A connector. The Mini PC side of this cable varies, depending on the device. A
+MK808 uses a Mini USB male connector. The UG802 and the MK802 III use a Micro USB male
+connector.
+* A MicroSD of at least 4GB in size to hold the linuxroot filesystem. (I used a 32GB class
+6 SDHC)
+* A windows based PC, preferably a desktop PC, as laptop PC's usually have underpowered USB
+buses. The USB bus of the Windows PC will need to provide All power required by both the
+mini PC and any USB devices you are connecting to it. A typical laptop is not up to this
+task. (Here I used a Windows XP SP3 VirtualBox guest under an Ubuntu 12.04 Desktop)
+* A linux based PC or PC that can be booted into linux via dual boot or Live CD boot. (
+I used my Ubuntu Desktop for this)
+* An internet connection, in order to download the 2 required files to complete this process
+and also to allow picuntu-da-server.sh to download packages once the Picuntu install is
+running on your device. (These are all in the GitHub [repo](https://github.com/sgjava/byoc/tree/master/picuntu))
