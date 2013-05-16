@@ -31,6 +31,9 @@ and also to allow picuntu-da-server.sh to download packages once the Picuntu ins
 running on your device. (These are all in the GitHub [repo](https://github.com/sgjava/byoc/tree/master/picuntu))
 
 * MK808 ~ $40-$50 US
+
 ![MK808](images/mk808-2.png)
+
 ![MK808 Inside](images/mk808-3.png)
+
 ![MK808 Inside](images/mk808-4.png)
