@@ -63,5 +63,5 @@ going to use here.
     * Let's see if we can record a 500 frame video
         * `export GST_DEBUG="*v4l2*:0"`
         * `gst-launch-1.0 v4l2src num-buffers=500 ! image/jpeg ! avimux ! filesink location=video.avi`
-        * Don't worry about __libv4l2: error dequeuing buf: Success__ since we will mute those later on
+        * Don't worry about __libv4l2: error dequeuing buf: Success__ messages since we will mute those later on
         * SCP video to your desktop PC and see if it recorded correctly
