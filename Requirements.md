@@ -17,23 +17,23 @@ connector.
 * A MicroSD of at least 4GB in size to hold the linuxroot filesystem. (I used a 32GB class
 6 SDHC)
 * A windows based PC, preferably a desktop PC, as laptop PC's usually have underpowered USB
-buses. The USB bus of the Windows PC will need to provide All power required by both the
+buses. The USB bus of the Windows PC will need to provide all power required by both the
 mini PC and any USB devices you are connecting to it. A typical laptop is not up to this
 task. (Here I used a Windows XP SP3 VirtualBox guest under an Ubuntu 12.04 Desktop)
-* A linux based PC or PC that can be booted into linux via dual boot or Live CD boot. (
+* A linux based PC or PC that can be booted into Linux via dual boot or Live CD boot. (
 I used my Ubuntu Desktop for this)
-* A USB Mouse and Keyboard to controll Mini PC.
+* A USB Mouse and Keyboard to control Mini PC.
 * A UVC compatible USB webcam. See [Skype on MK808, UG802, MX1, Neo G4 and MK802 III – Androydz.com](http://www.androydz.com/skype-on-android-mini-pc) for
 a list of cameras. (I used a HP Webcam HD-2200 for testing). USB cameras can be funky under
 Linux, so stick to one that someone has reported working or you risk compatibility issues. You
 should get a camera that supports MJPEG compression, but raw YUYV works as well.
-* An internet connection, in order to download the 2 required files to complete this process
+* An Internet connection, in order to download the 2 required files to complete this process
 and also to allow picuntu-da-server.sh to download packages once the Picuntu install is
 running on your device. (These are all in the GitHub [repo](https://github.com/sgjava/byoc/tree/master/picuntu))
 
 ### Hardware to purchase
 
-You can get most of the hardward shipped from the US, but some of the optional hardware
+You can get most of the hardware shipped from the US, but some of the optional hardware
 I bought off of ebay from Chinese retailers. ePacket shipping usually takes a couple
 of weeks and you can track it. Some other free shipping comes 
 
