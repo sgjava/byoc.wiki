@@ -9,7 +9,7 @@ Bluetooth integrated. However it looks like you can use an external wifi dongle 
 * RK3066 based Mini PC. (I used the built in wifi)
     * [PicUntu Compatibility Matrix for Selected RK3066 based Devices](Compatibility)
     * [Supported Network Devices](Network)
-* A monitor or TV with an available HDMI input (I used an Atrix Lapdock
+* A monitor or TV with an available HDMI input (I used an Atrix Lapdock)
 * An OTG USB cable appropriate for your device. For the Windows PC side we need a full
 size USB A connector. The Mini PC side of this cable varies, depending on the device. A
 MK808 uses a Mini USB male connector. The UG802 and the MK802 III use a Micro USB male
