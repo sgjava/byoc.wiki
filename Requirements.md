@@ -58,12 +58,15 @@ different class as long as it's compatible with your Mini PC)
 * Output 5V DC 2A USB Charger Adapter Supply Wall Home supply US ~$5-S10 US (This is handy
 when you need more juice for devices attached to the Mini PC. I am however testing with a
 headless Mini PC with just power and USB camera attached)
-   * [Output 5V DC 2A USB Charger Adapter Supply Wall Home supply US](http://www.ebay.com/itm/Output-5V-DC-2A-USB-Charger-Adapter-Supply-Wall-Home-supply-US/390579536761?_trksid=p2047675.m1850&_trkparms=aid%3D222002%26algo%3DSIC.FIT%26ao%3D1%26asc%3D11%26meid%3D7688748079136424148%26pid%3D100011%26prg%3D1005%26rk%3D1%26sd%3D350744532417%26)
+   * [Output 5V DC 2A USB Charger Adapter Supply Wall Home supply US](http://www.ebay.com/itm/Output-5V-DC-2A-USB-Charger-Adapter-Supply-Wall-Home-supply-US-/390579536761?pt=Other_Tablet_eReader_Accessories&hash=item5af05ac379)
 
 ![Charger](images/2apower.jpg)
 
 * USB Slim Cooling Cooler Fan for PS2 Playstation Console ~$3-$5 US (This is in case I wan to over
-clock the Mini PC or run full throttle all the time)
+clock the Mini PC or run full throttle all the time. People have hacked in heat sink mods, but I'm
+trying to keep it simple here)
+   * [Output 5V DC 2A USB Charger Adapter Supply Wall Home supply US](http://www.ebay.com/itm/New-For-Sony-Playstation-2-PS2-USB-Mini-Cooling-Fan-Cooler-/320936755503?pt=US_Video_Gaming_Replacement_Parts_Tools&hash=item4ab952412f)
+
 
 ![Charger](images/fan.jpg)
 
