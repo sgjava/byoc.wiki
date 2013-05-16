@@ -45,9 +45,11 @@ of weeks and you can track it. Some other free shipping comes
 * UVC compatible USB Camera ~$10-$20 US (for a cheap high definition starter camera)
 
 ![Webcam](images/webcam.jpg)
+    * [HP Webcam HD-2200](http://www.amazon.com/HP-Webcam-HD-2200-BR384AA-ABA/dp/B004UR9P9Q)
 
 * 32G microSDHC Class 6 Memory Card ~$20-$30 US (Obviously you can use a smaller size or
 different class as long as it's compatible with your Mini PC)
+   * [TOPRAM 32GB 32G microSD microSDHC micro SD Class 6 C6 Memory Card](http://www.newegg.com/Product/Product.aspx?Item=9SIA12K0970700)
 
 ![microSDHC](images/micro-sdhc.jpg)
 
@@ -56,6 +58,7 @@ different class as long as it's compatible with your Mini PC)
 * Output 5V DC 2A USB Charger Adapter Supply Wall Home supply US ~$5-S10 US (This is handy
 when you need more juice for devices attached to the Mini PC. I am however testing with a
 headless Mini PC with just power and USB camera attached)
+   * [Output 5V DC 2A USB Charger Adapter Supply Wall Home supply US](http://www.ebay.com/itm/Output-5V-DC-2A-USB-Charger-Adapter-Supply-Wall-Home-supply-US/390579536761?_trksid=p2047675.m1850&_trkparms=aid%3D222002%26algo%3DSIC.FIT%26ao%3D1%26asc%3D11%26meid%3D7688748079136424148%26pid%3D100011%26prg%3D1005%26rk%3D1%26sd%3D350744532417%26)
 
 ![Charger](images/2apower.jpg)
 
