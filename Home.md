@@ -2,7 +2,7 @@
 
 [BYOC](https://github.com/sgjava/byoc/wiki) is a RK3066 based system that turns
 an Android Google TV player into an intelligent camera system. You can of
-course just use it as a network based webcam as well. Some of the advantages of
+course just use it as a wireless IP based webcam as well. Some of the advantages of
 using a self contained intelligent camera system are: 
  
 * An attached USB camera is more reliable than most wifi cameras as it relates to
