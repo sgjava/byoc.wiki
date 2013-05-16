@@ -1,4 +1,4 @@
-## Hardware Requirements
+## Hardware
 
 Before getting started make sure you have the required hardware. The devices vary
 depending on the vendor you buy it from. All the testing I did was on a MK808 I
