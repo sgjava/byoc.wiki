@@ -103,8 +103,8 @@ Congratulations, you have created the linuxroot filesystem. One task remains & y
 
 ###Upgrading your PicUntu installation to RC3
 
-* [Supported Network Devices](wiki/Network)
-* [PicUntu Compatibility Matrix for Selected RK3066 based Devices](wiki/Compatibility)
+* [Supported Network Devices](Network)
+* [PicUntu Compatibility Matrix for Selected RK3066 based Devices](Compatibility)
 * All referenced files can be found in [BYOC project](https://github.com/sgjava/byoc/tree/master/picuntu)
 
 ###You Will Need
