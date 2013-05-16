@@ -35,7 +35,7 @@ going to use here.
         * `adduser <username> sudo`
         * `usermod -a -G video <username>`
     * Install gstreamer
-    <pre><code>sudo apt-get install python-gi python3-gi \
+    <pre><code>apt-get install python-gi python3-gi \
         gstreamer1.0-tools \
         gir1.2-gstreamer-1.0 \
         gir1.2-gst-plugins-base-1.0 \
