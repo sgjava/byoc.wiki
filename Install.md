@@ -1,7 +1,7 @@
 ### Installation
 
 You assume all the risks that come with flashing an Android device. It's very
-painless and hard to screw up, but if you do brick your Mini PC your on your
+painless and hard to screw up, but if you do brick your Mini PC you are on your
 own!
 
 I had problems using mjpg-streamer, uvccapture, fswebcam which return
