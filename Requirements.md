@@ -43,9 +43,9 @@ of weeks and you can track it. Some other free shipping comes
 ![MK808](images/mk808-5.png)
 
 * UVC compatible USB Camera ~$10-$20 US (for a cheap high definition starter camera)
+    * [HP Webcam HD-2200](http://www.amazon.com/HP-Webcam-HD-2200-BR384AA-ABA/dp/B004UR9P9Q)
 
 ![Webcam](images/webcam.jpg)
-    * [HP Webcam HD-2200](http://www.amazon.com/HP-Webcam-HD-2200-BR384AA-ABA/dp/B004UR9P9Q)
 
 * 32G microSDHC Class 6 Memory Card ~$20-$30 US (Obviously you can use a smaller size or
 different class as long as it's compatible with your Mini PC)
