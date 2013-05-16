@@ -8,9 +8,9 @@ using a self contained intelligent camera system are:
 * An attached USB camera is more reliable than most wifi cameras as it relates to
 connectivity and FPS consistency.
 * A wider selection of camera resolutions and features for the money. You can
-build a high definition camera (1280x720) for less than $100 US. You can also
-choose the USB camera that fits the application at hand. Swap out the camera
-for a fraction of an IP based equivalent.
+build a high definition camera (1280x720) for less than $100 US (I paid $88.22
+with free shipping). You can also choose the USB camera that fits the application
+at hand. Swap out the camera for a fraction of an IP based equivalent.
 * Resilience in terms of network connectivity which isn't required to capture
 video. Once network services are restored the video files can be transferred
 via email, SCP, etc.

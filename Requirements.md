@@ -32,6 +32,10 @@ running on your device. (These are all in the GitHub [repo](https://github.com/s
 
 ### Hardware to purchase
 
+You can get most of the hardward shipped from the US, but some of the optional hardware
+I bought off of ebay from Chinese retailers. ePacket shipping usually takes a couple
+of weeks and you can track it. Some other free shipping comes 
+
 * MK808 ~$40-$50 US
 
 ![MK808](images/mk808-2.png)
@@ -41,7 +45,15 @@ running on your device. (These are all in the GitHub [repo](https://github.com/s
 
 ![Webcam](images/webcam.jpg)
 
-* 32G microSDHC Class 6 Memory Card ~$20-$30 US
+* 32G microSDHC Class 6 Memory Card ~$20-$30 US (Obviously you can use a smaller size or
+different class as long as it's compatible with your Mini PC)
 
 ![microSDHC](images/micro-sdhc.jpg)
 
+### Optional Hardware
+
+* Output 5V DC 2A USB Charger Adapter Supply Wall Home supply US ~$5-S10 US (This is handy
+when you need more juice for devices attached to the Mini PC. I am however testing with a
+headless Mini PC with just power and UCB camera attached)
+
+![Charger](images/2apower.jpg)
