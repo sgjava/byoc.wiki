@@ -29,7 +29,7 @@ going to use here.
         <pre><code>Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
         Bus 002 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
         Bus 002 Device 002: ID 03f0:a707 Hewlett-Packard</code></pre>
-        * Note "Hewlett-Packard"is my camera
+        * Note "Hewlett-Packard" is my camera
     * Add non-privileged user
         * `useradd <username>`
         * `adduser <username> sudo`
