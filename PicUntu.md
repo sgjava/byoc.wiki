@@ -102,7 +102,7 @@ Congratulations, you have created the linuxroot filesystem. One task remains & y
 
 Follow the instructions, then go to Running picuntu-da-server.
 
-[Flashing the PicUntu kernel as the Android recovery image](PicuntuKernelInstaller)
+[Flashing the PicUntu kernel as the Android recovery image](PicuntuKernelInstaller4)
 
 ###Running picuntu-da-server
 
