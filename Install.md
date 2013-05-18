@@ -1,15 +1,15 @@
 ### Installation
 
-You assume all the risks that come with flashing an Android device. It's very
+__You assume all the risks that come with flashing an Android device. It's very
 painless and hard to screw up, but if you do brick your Mini PC you are on your
-own!
+own!__
 
 I had problems using mjpg-streamer, uvccapture, fswebcam which return
 __VIDIOC_DQBUF: Invalid argument__ or something similar. Cheese, gstreamer
 and vlc player (cvlc) worked. gstreamer worked the best, so that's what we are
 going to use here.
 
-1. Test USB camera under original ROM 
+1. Test USB camera under the original ROM 
     * Boot up Mini PC with original ROM and configure your Google account
     * Download camera app if your ROM doesn't have one
     * Plug in your camera and take a picture
@@ -20,7 +20,7 @@ going to use here.
     * Extract zip file on Windows PC and read README FIRST.TXT
 3. Install PicUntu 0.9 RC3    
     * Follow [Install](PicUntu) directions
-    * When complete reboot into using terminal with original ROM or Reboot app in Finless Rom (use bootloader option)
+    * When complete reboot into PicUntu using terminal with original ROM or Reboot app in Finless Rom (use bootloader option)
     * Make sure networking is working (ping gateway, etc.)
 4. Test camera under PicUntu
     * SSH into Mini PC as root/12qwaszx
@@ -35,7 +35,7 @@ going to use here.
         * `adduser <username> sudo`
         * `usermod -a -G video <username>`
     * Install gstreamer
-    <pre><code>sudo apt-get install python-gi python3-gi \
+    <pre><code>apt-get install python-gi python3-gi \
         gstreamer1.0-tools \
         gir1.2-gstreamer-1.0 \
         gir1.2-gst-plugins-base-1.0 \
