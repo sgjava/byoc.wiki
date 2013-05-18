@@ -100,7 +100,7 @@ The filesystem is synched and the target device is ejected. You can now remove t
 
 Congratulations, you have created the linuxroot filesystem. One task remains & you will be booting into PicUntu!
 
-## Flashing the PicUntu kernel as the Android recovery image
+### Flashing the PicUntu kernel as the Android recovery image
 
 ###You will need
 
