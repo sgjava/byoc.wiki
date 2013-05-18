@@ -64,9 +64,8 @@ headless Mini PC with just power and USB camera attached)
 
 ![Charger](images/2apower.jpg)
 
-* USB Slim Cooling Cooler Fan for PS2 Playstation Console ~$3-$5 US (This is in case I want to over
-clock the Mini PC or run full throttle all the time. People have hacked in heat sink mods, but I'm
-trying to keep it simple here)
+* USB Slim Cooling Cooler Fan for PS2 Playstation Console ~$3-$5 US (I used this to keep the Mini PC cool while
+running over 1.0 GHz. People have hacked in heat sink mods, but I'm trying to keep it simple here)
    * [USB Slim Cooling Cooler Fan for PS2 Playstation Console](http://www.ebay.com/itm/New-For-Sony-Playstation-2-PS2-USB-Mini-Cooling-Fan-Cooler-/320936755503?pt=US_Video_Gaming_Replacement_Parts_Tools&hash=item4ab952412f)
 
 
