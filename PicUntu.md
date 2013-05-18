@@ -100,6 +100,14 @@ The filesystem is synched and the target device is ejected. You can now remove t
 
 Congratulations, you have created the linuxroot filesystem. One task remains & you will be booting into PicUntu!
 
+###Running picuntu-da-server
+
+1. Run picuntu-da-server.sh. 
+   <pre><code>cd /usr/local/picuntu
+   ./picuntu-da-server.sh</code></pre>
+
+Follow the on screen instructions. Choose UG802 if you are running an MK802 III.
+
 ###Upgrading your PicUntu installation to RC3
 
 * [Supported Network Devices](Network)
