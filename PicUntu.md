@@ -100,9 +100,14 @@ The filesystem is synched and the target device is ejected. You can now remove t
 
 Congratulations, you have created the linuxroot filesystem. One task remains & you will be booting into PicUntu!
 
+Follow the instructions, then go to Running picuntu-da-server.
+
+[Flashing the PicUntu kernel as the Android recovery image](PicuntuKernelInstaller)
+
 ###Running picuntu-da-server
 
-1. Run picuntu-da-server.sh. 
+1. Login as root/12qwaszx
+3. Run picuntu-da-server.sh. 
    <pre><code>cd /usr/local/picuntu
    ./picuntu-da-server.sh</code></pre>
 
@@ -137,7 +142,7 @@ sync
 sync</code></pre>
 5. Shut down PicUntu and remove power once screen goes blank.
 <pre><code>shutdown now -h</code></pre>
-6. Follow the steps here to flash your desired RC3 kernel, continue with step 7.
+6. Follow the steps [here](PicuntuRC3KernelInstaller) to flash your desired RC3 kernel, continue with step 7.
 7. Now that you have installed the RC3 kernel, let's boot into it. Power the system up, it will go into Android. Open up an Android terminal session. Type the following commands:
 <pre><code>su reboot
 recovery</code></pre>
