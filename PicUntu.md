@@ -1,6 +1,8 @@
 ## PicUntu Linux Step by Step Install
 
-This is primarily from the [Miniand](https://www.miniand.com/wiki/Picuntu+Linux+Step+by+Step+Installation) site with minor modifications I've figured out along the way. I left the original download links intact, but you can clone this project to download all the files. The files are in the [repo](https://github.com/sgjava/byoc/tree/master/picuntu).
+This is primarily from the [Miniand](https://www.miniand.com/wiki/Picuntu+Linux+Step+by+Step+Installation) site with minor modifications
+I've figured out along the way. I left the original download links intact, but you can clone this project to download all
+the [files](https://github.com/sgjava/byoc/tree/master/picuntu).
 
 ### Getting Started
 
