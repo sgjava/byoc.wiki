@@ -32,8 +32,8 @@ going to use here.
         * Note "Hewlett-Packard" is my camera
     * Add non-privileged user
         * `useradd <username>`
-        * `useradd <username>`
         * `passwd <username>`
+        * `adduser <username> sudo`
         * `usermod -a -G video <username>`
     * Install gstreamer
     <pre><code>apt-get install python-gi python3-gi \
