@@ -31,7 +31,7 @@ going to use here.
         Bus 002 Device 002: ID 03f0:a707 Hewlett-Packard</code></pre>
         * Note "Hewlett-Packard" is my camera
     * Add non-privileged user
-        * `useradd <username>`
+        * `useradd  -d /home/<username> -m <username>`
         * `passwd <username>`
         * `adduser <username> sudo`
         * `usermod -a -G video <username>`
