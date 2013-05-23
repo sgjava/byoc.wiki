@@ -112,6 +112,12 @@ going to use here.
         <pre><code>Accepted input stream from ('127.0.0.1', 39999)</code></pre>
     * Go to http://192.168.1.69:1337 (change to the IP address to that of the Mini PC)
         <pre><code>192.168.1.106 - - [22/May/2013 22:19:21] "GET / HTTP/1.1" 200 166</code></pre>
-        
+    * At this point you have a streaming MJPEG webcam. You can stop here or you can proceed to step 6 to make
+      your Mini PC an intelligent camera system.
+6. [CVP](https://github.com/sgjava/cvp/wiki) is a Python based system that takes
+   input from video sources such as network cameras, web cams, files, etc. and
+   makes intelligent decisions based on analyzing each frame.
+    * Follow CVP [install](https://github.com/sgjava/cvp/wiki/Install) directions.
+         
         
     

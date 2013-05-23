@@ -50,6 +50,15 @@ to check the shipping method.
 
 ![Webcam](images/webcam.jpg)
 
+    * [Microsoft LifeCam HD-3000 for Business](http://www.amazon.com/Microsoft-LifeCam-HD-3000-for-Business/dp/B005BZNEKM)
+
+![Webcam](images/lifecam.jepg)
+
+    * [Kinobo USB "Origami" Webcam](http://www.amazon.com/Kinobo-Origami-Webcam-Desktop-microphone/dp/B004FLJ4YI)
+    Camera is cheap, but only supports RAW video. It's a cheap way to get 1600 X 1200 resolution.
+    
+![Webcam](images/kinobo.jpeg)
+
 * 32G microSDHC Class 6 Memory Card ~$20-$30 US (Obviously you can use a smaller size or
 different class as long as it's compatible with your Mini PC. I'm waiting on a 64 GB micro
 SDXC class 10 which should speed up I/O and double the storage)
