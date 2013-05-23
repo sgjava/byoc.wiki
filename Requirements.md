@@ -47,13 +47,9 @@ to check the shipping method.
 
 * UVC compatible USB Camera ~$10-$20 US (for a cheap high definition starter camera)
     * [HP Webcam HD-2200](http://www.amazon.com/HP-Webcam-HD-2200-BR384AA-ABA/dp/B004UR9P9Q)
-
 ![Webcam](images/webcam.jpg)
-
     * [Microsoft LifeCam HD-3000 for Business](http://www.amazon.com/Microsoft-LifeCam-HD-3000-for-Business/dp/B005BZNEKM)
-
 ![Webcam](images/lifecam.jepg)
-
     * [Kinobo USB "Origami" Webcam](http://www.amazon.com/Kinobo-Origami-Webcam-Desktop-microphone/dp/B004FLJ4YI)
     Camera is cheap, but only supports RAW video. It's a cheap way to get 1600 X 1200 resolution.
     
