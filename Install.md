@@ -99,3 +99,18 @@ going to use here.
         * `gst-launch-1.0 v4l2src num-buffers=500 ! image/jpeg ! avimux ! filesink location=video.avi`
         * Don't worry about __libv4l2: error dequeuing buf: Success__ messages since we will mute those later on
         * SCP video to your desktop PC and see if it recorded correctly
+5. Test streaming over HTTP
+    * Run GStreamerMjpeg Python class
+        * Copy [streamer](https://github.com/sgjava/byoc/tree/master/streamer) package to your home dir
+        * `export PYTHONPATH=/home/<username>/streamer`
+        * `python -u /home/<username>/streamer/GStreamerMjpeg.py`
+        <pre><code>Launching camera server on port 1337
+        Launch input stream thread
+        Httpd serve foreverWaiting for input stream from gstreamer...</code></pre>
+    * Start another SSH session and run gstreamer pipeline
+        * `gst-launch-1.0 v4l2src, timeout=5 ! image/jpeg, framerate=30/1, width=320, height=240 ! multipartmux boundary=cvp ! tcpclientsink port=9999&>/dev/null`
+        <pre><code>Accepted input stream from ('127.0.0.1', 39999)
+        192.168.1.106 - - [22/May/2013 22:19:21] "GET / HTTP/1.1" 200 166</code></pre>
+        
+        
+    
