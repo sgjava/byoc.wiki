@@ -110,7 +110,7 @@ going to use here.
     * Start another SSH session and run gstreamer pipeline
         * `gst-launch-1.0 v4l2src, timeout=5 ! image/jpeg, framerate=30/1, width=320, height=240 ! multipartmux boundary=cvp ! tcpclientsink port=9999&>/dev/null`
         <pre><code>Accepted input stream from ('127.0.0.1', 39999)</code></pre>
-    * Go to http://192.168.1.69:1337 (change to the IP address of Mini PC with camera)
+    * Go to http://192.168.1.69:1337 (change to the IP address to that of the Mini PC)
         <pre><code>192.168.1.106 - - [22/May/2013 22:19:21] "GET / HTTP/1.1" 200 166</code></pre>
         
         
