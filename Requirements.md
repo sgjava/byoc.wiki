@@ -60,8 +60,8 @@ to check the shipping method.
 ![Webcam](images/kinobo.jpeg)
 
 * 32G microSDHC Class 6 Memory Card ~$20-$30 US (Obviously you can use a smaller size or
-different class as long as it's compatible with your Mini PC. I'm waiting on a 64 GB micro
-SDXC class 10 which should speed up I/O and double the storage)
+different class as long as it's compatible with your Mini PC. I tested a 64GB micro SDXC card
+and it will not format using ext4)
    * [TOPRAM 32GB 32G microSD microSDHC micro SD Class 6 C6 Memory Card](http://www.newegg.com/Product/Product.aspx?Item=9SIA12K0970700)
 
 ![microSDHC](images/micro-sdhc.jpg)
