@@ -31,8 +31,7 @@ going to use here.
         Bus 002 Device 002: ID 03f0:a707 Hewlett-Packard</code></pre>
         * Note "Hewlett-Packard" is my camera
     * Add non-privileged user
-        * `useradd  -d /home/<username> -m <username>`
-        * `passwd <username>`
+        * `adduser <username>`
         * `adduser <username> sudo`
         * `usermod -a -G video <username>`
     * Install gstreamer
@@ -44,6 +43,8 @@ going to use here.
         gstreamer1.0-plugins-ugly \
         gstreamer1.0-plugins-bad \
         gstreamer1.0-libav</code></pre>
+    * Install uvcdynctrl
+    <pre><code>apt-get install uvcdynctrl</code></pre>
     * reboot
     * SSH in as user you just created
     * Get camera information
