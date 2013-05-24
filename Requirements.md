@@ -45,7 +45,7 @@ to check the shipping method.
 ![MK808](images/mk808-2.png)
 ![MK808](images/mk808-5.png)
 
-* UVC compatible USB Camera ~$10-$20 US (for a cheap high definition starter camera)
+* UVC compatible USB Camera ~$10-$20 US (for a cheap high definition starter camera. Below are cameras I have tested)
 
 * [HP Webcam HD-2200](http://www.amazon.com/HP-Webcam-HD-2200-BR384AA-ABA/dp/B004UR9P9Q)
 
