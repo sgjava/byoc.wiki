@@ -1,10 +1,10 @@
 ## Hardware
 
 Before getting started make sure you have the required hardware. The devices vary
-depending on the vendor you buy it from. All the testing I did was on a MK808 I
-bought on Amazon. Check the compatibility page below and make sure you buy one
-with a supported wifi chipset. Wifi does not work RK3066 dual core Mini PCs with
-Bluetooth integrated. However it looks like you can use an external wifi
+depending on which vendor you buy them from. All the testing I did was on a MK808 I
+bought on Amazon (two different vendors). Check the compatibility page below and make
+sure you buy one with a supported wifi chipset. Wifi does not work RK3066 dual core Mini
+PCs with Bluetooth integrated. However it looks like you can use an external wifi
 dongle [Ubuntu Linux (Picuntu RC3) on Measy U2C (RK3066) with WiFi dongle](http://hwswbits.blogspot.com.es/2013/03/ubuntu-linux-picuntu-rc3-on-measy-u2c.html).
 
 * RK3066 based Mini PC. (I used the built in wifi)
