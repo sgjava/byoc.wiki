@@ -1,4 +1,4 @@
-## Build Your Own Camera
+### Build Your Own Camera
 
 [BYOC](https://github.com/sgjava/byoc/wiki) is an RK3066 based system that turns
 an Android Google TV player into an intelligent camera system. You can of

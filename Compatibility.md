@@ -1,4 +1,4 @@
-##PicUntu Compatibility Matrix for Selected RK3066 based Devices
+### PicUntu Compatibility Matrix for Selected RK3066 based Devices
 
 
 |Device Name 	 |Manufacturer 	|Released 	|NAND flash 	|Wifi Chipset 	|Bluetooth Chipset 	|Special notes                                           |

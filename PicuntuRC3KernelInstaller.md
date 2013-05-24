@@ -1,4 +1,4 @@
-## Using PicuntuRC3KernelInstaller to Flash your Desired RC3 kernel
+### Using PicuntuRC3KernelInstaller to Flash your Desired RC3 kernel
 
 ###You will need
 
