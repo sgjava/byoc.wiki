@@ -118,6 +118,12 @@ going to use here.
    input from video sources such as network cameras, web cams, files, etc. and
    makes intelligent decisions based on analyzing each frame.
     * Follow CVP [install](https://github.com/sgjava/cvp/wiki/Install) directions.
+7. Make copies of linuxroot sd (this will save a hugh amount of time). Note that this will only work on similar Mini PC hardware. You
+   can also make a base install to revert back to in case you screw it up some how.
+    * `sudo tar -pzcf /home/<username>/linuxroot.tar.gz -C /media/linuxroot .`
+        * Change <username> and SDHC location as needed.
+    * `sudo tar -pzxf /home/<username>/linuxroot.tar.gz -C /media/linuxroot`
+        * Change <username> and SDHC location as needed.
          
         
     
