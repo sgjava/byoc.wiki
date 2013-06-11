@@ -120,10 +120,15 @@ going to use here.
     * Follow CVP [install](https://github.com/sgjava/cvp/wiki/Install) directions.
 7. Make copies of linuxroot sd (this will save a huge amount of time). Note that this will only work on similar Mini PC hardware. You
    can also make a base install to revert back to in case you screw it up some how.
+   Compress with permissions:
     * `sudo tar -pzcf /home/<username>/linuxroot.tar.gz -C /media/linuxroot .`
         * Change <username> and SDHC location as needed.
+   Extract with permissions:
     * `sudo tar -pzxf /home/<username>/linuxroot.tar.gz -C /media/linuxroot`
         * Change <username> and SDHC location as needed.
+8. If you flashed Finless ROM you can reboot into recovery which will cause PicUntu to boot instead of Android. You will not be able
+   to get back to Android again without reflashing (pressing the reset button on MK808). Otherwise you should reboot into bootloader
+   until you are ready for PicUntu only.
          
         
     
