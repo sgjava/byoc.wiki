@@ -27,3 +27,4 @@ load a GUI desktop for management if desired.
 * [License](wiki/License)
 * [Requirements](wiki/Requirements)
 * [Install](wiki/Install)
+* [Troubleshooting](wiki/Troubleshooting)
