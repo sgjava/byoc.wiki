@@ -31,8 +31,8 @@ load a GUI desktop for management if desired.
 
 Optimized network performance compared to always streaming cameras.
 
-![Central server](images/central.png)
+![Central server](wiki/images/central.png)
 
-![Front camera](images/front.png)
+![Front camera](wiki/images/front.png)
 
-![Front side camera](images/front-side.png)
+![Front side camera](wiki/images/front-side.png)
