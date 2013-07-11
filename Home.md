@@ -38,13 +38,13 @@ the time. The spikes you see are SCP activity from the BYOC cameras.
 
 Now look at Front camera which is 1280x720 (3 times the resolution of 640 x 480) at 10 FPS. Note the outgoing traffic averages
 252 Kbps. So that means about 1/4 the traffic and 3 times the resolution. This is possible since only compressed motion videos are
-transfered over the network. By using the extra RK3066 core for compression your get about 10 times smaller files compared to MJPEG.
-As better video compression is implemented expect smaller files.
+transfered over the network. By using the extra RK3066 core for compression your get about 10 times smaller files using XVID compared
+to MJPEG. As better video compression is implemented expect smaller files.
  
 
 ![Front camera](wiki/images/front.png)
 
-Finally Front side camera is using 1280x1024 at 5 FPS. It averages only 37 Kbps for the same 24 hour period. If you only sent files that
+Finally Front Side camera is using 1280x1024 at 5 FPS. It averages only 37 Kbps for the same 24 hour period. If you only sent files that
 had just people detected it would use a lot less bandwidth. It really depends on the conditions and features you have enabled in CVP.
 
 ![Front side camera](wiki/images/front-side.png)
