@@ -28,3 +28,11 @@ load a GUI desktop for management if desired.
 * [Requirements](wiki/Requirements)
 * [Install](wiki/Install)
 * [Troubleshooting](wiki/Troubleshooting)
+
+Optimized network performance compared to always streaming cameras.
+
+![Central server](images/central.png)
+
+![Front camera](images/front.png)
+
+![Front side camera](images/front-side.png)
