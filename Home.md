@@ -30,7 +30,7 @@ load a GUI desktop for management if desired.
 * [Troubleshooting](wiki/Troubleshooting)
 
 Here's an example of optimized network performance compared to always streaming cameras. The CVP server uses
-a centralized model with four 640x480 MJPEG cameras that operate an average of about 15 FPS. During night
+a centralized model with four 640x480 MJPEG cameras that operate an average of about 15 FPS. During night (least amount of traffic)
 time hours incoming traffic is just above 4 Mbps or about 1 Mbps per camera. This is because a centralized server is reading frames all
 the time. The spikes you see are SCP activity from the BYOC cameras.
 
