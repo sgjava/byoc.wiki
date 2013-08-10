@@ -203,7 +203,7 @@ If you have added any modules to PicUntu RC2 - they will NOT work in RC3, you wi
 <pre><code>cpufreq-set -g userspace #if you want direct control of the cpu speed
 cpufreq-set -g ondemand # safest
 cpufreq-set -g conservative # least power consumption</code></pre>
-5.To get a list of speeds you can set
+5. To get a list of speeds you can set
 <pre><code>cpufreq-info -s</code></pre>
 6. To set max frequency (only userspace)
 <pre><code>cpufreq-set -u <freq></code></pre>
