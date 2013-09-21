@@ -49,7 +49,8 @@ to check the shipping method.
 
 * [Kinobo USB "Origami" Webcam](http://www.amazon.com/Kinobo-Origami-Webcam-Desktop-microphone/dp/B004FLJ4YI) This camera is cheap, but only supports RAW video. It's a
   cheap way to get 1600 X 1200 resolution. I'm running this full time 1280x1024 @ 5 FPS. It uses about 30% CPU since it has to encode raw images with gstreamer. Image
-  quality is pretty good. Leave it to the cheap camera to be the most solid.
+  quality is pretty good. Leave it to the cheap camera to be the most solid. The camera sits nicely on top of a aluminum vertical sliding window and blends in perfectly.
+  No mounting required.  
 
 ![Webcam](images/kinobo.jpeg)
 
