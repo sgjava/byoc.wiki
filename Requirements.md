@@ -64,7 +64,7 @@ to check the shipping method.
   using MJPEG mode and you will get a bad JPEG now and then. I ran this full time 1280x720 @ 10 FPS. It only
   pulls ~20% CPU doing motion detection and saving MJPEG videos. I use a worker to convert it to an MP4 video and SCP to
   another server for people detection. Image quality is pretty good. After 4 months of 24/7 use I cannot recommend this camera.
-  It would disappear from USB devices (lsusb) and would require a power off to get it back online. THis happened at
+  It would disappear from USB devices (lsusb) and would require a power off to get it back online. This happened at
   least once a week.
 
 ![Webcam](images/lifecam.jpeg)
