@@ -47,24 +47,26 @@ to check the shipping method.
 
 * UVC compatible USB Camera ~$10-$20 US (for a cheap high definition starter camera. Below are cameras I have tested)
 
+* [Kinobo USB "Origami" Webcam](http://www.amazon.com/Kinobo-Origami-Webcam-Desktop-microphone/dp/B004FLJ4YI) This camera is cheap, but only supports RAW video. It's a
+  cheap way to get 1600 X 1200 resolution. I'm running this full time 1280x1024 @ 5 FPS. It uses about 30% CPU since it has to encode raw images with gstreamer. Image
+  quality is pretty good. Leave it to the cheap camera to be the most solid.
+
+![Webcam](images/kinobo.jpeg)
+
 * [HP Webcam HD-2200](http://www.amazon.com/HP-Webcam-HD-2200-BR384AA-ABA/dp/B004UR9P9Q) This camera didn't work too
-  well for outside daylight. I also recived broken images while recording motion. I cannot recommend this camera
+  well for outside daylight. I also received broken images while recording motion. I cannot recommend this camera
   except for development use maybe.
 
 ![Webcam](images/webcam.jpg)
 
 * [Microsoft LifeCam HD-3000 for Business](http://www.amazon.com/Microsoft-LifeCam-HD-3000-for-Business/dp/B005BZNEKM) This
-  camera has been pretty solid using MJPEG although you will get a bad JPEG now and then. I'm running this full time
-  1280x720 @ 10 FPS. It only pulls ~20% CPU doing motion detection and saving MJPEG videos. I use a worker to convert it
-  to an MP4 video and SCP to another server for people detection. Image quality is pretty good.
+  camera has using MJPEG although you will get a bad JPEG now and then. I'm running this full time 1280x720 @ 10 FPS. It only
+  pulls ~20% CPU doing motion detection and saving MJPEG videos. I use a worker to convert it   to an MP4 video and SCP to
+  another server for people detection. Image quality is pretty good. After 4 months of 24/7 use I cannot recommend this camera
+  either. It would disappear from USB devices (lsusb) and would require a power off to get it back online. THis happened at
+  least once a week.
 
 ![Webcam](images/lifecam.jpeg)
-
-* [Kinobo USB "Origami" Webcam](http://www.amazon.com/Kinobo-Origami-Webcam-Desktop-microphone/dp/B004FLJ4YI) This camera is cheap, but only supports RAW video. It's a
-  cheap way to get 1600 X 1200 resolution. I running this full time 1280x1024 @ 5 FPS. It uses about 30% CPU since it has to encode raw images with gstreamer. Image
-  quality is pretty good.
-
-![Webcam](images/kinobo.jpeg)
 
 * 32G microSDHC Class 6 Memory Card ~$20-$30 US (Obviously you can use a smaller size or
 different class as long as it's compatible with your Mini PC. I tested a 64GB micro SDXC card
