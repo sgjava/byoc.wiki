@@ -114,7 +114,10 @@ going to use here.
         <pre><code>192.168.1.106 - - [22/May/2013 22:19:21] "GET / HTTP/1.1" 200 166</code></pre>
     * At this point you have a streaming MJPEG webcam. You can stop here or you can proceed to step 6 to make
       your Mini PC an intelligent camera system.
-6. Add network checking script
+6. Add network checking script. Since wifi connections will have connectivity problems for a number of reasons it's
+   prudent to monitor the connection from the device. Checking every five minutes will usually be enough for most
+   scenarios. You can go down to every minute resolution with Cron. Using this script has mad my BYOC cameras as or
+   more reliable than my stand alone network cameras.
     * `sudo su -`
     * `wget https://raw.github.com/sgjava/byoc/master/scripts/checknet.sh`
     * `mkdir -p /opt/scripts`
