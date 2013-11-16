@@ -65,7 +65,9 @@ to check the shipping method.
   pulls ~20% CPU doing motion detection and saving MJPEG videos. I use a worker to convert it to an MP4 video and SCP to
   another server for people detection. Image quality is pretty good. After 4 months of 24/7 use I cannot recommend this camera.
   It would disappear from USB devices (lsusb) and would require a power off to get it back online. This happened at
-  least once a week.
+  least once a week. Update - after switching to 800x600 resolution the camera became very stable and has not failed over a
+  couple of months. It seems with a lot of the cameras you cannot use maximum resolution and FPS or they will malfunction over
+  time.
 
 ![Webcam](images/lifecam.jpeg)
 
@@ -92,5 +94,3 @@ running over 1.0 GHz. People have hacked in heat sink mods, but I'm trying to ke
    * [USB Slim Cooling Cooler Fan for PS2 Playstation Console](http://www.ebay.com/itm/New-For-Sony-Playstation-2-PS2-USB-Mini-Cooling-Fan-Cooler-/320936755503?pt=US_Video_Gaming_Replacement_Parts_Tools&hash=item4ab952412f)
 
 ![Fan](images/fan.jpg)
-
-

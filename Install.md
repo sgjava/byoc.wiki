@@ -114,11 +114,20 @@ going to use here.
         <pre><code>192.168.1.106 - - [22/May/2013 22:19:21] "GET / HTTP/1.1" 200 166</code></pre>
     * At this point you have a streaming MJPEG webcam. You can stop here or you can proceed to step 6 to make
       your Mini PC an intelligent camera system.
-6. [CVP](https://github.com/sgjava/cvp/wiki) is a Python based system that takes
+6. Add network checking script
+    * `sudo su -`
+    * `wget https://raw.github.com/sgjava/byoc/master/scripts/checknet.sh`
+    * `mkdir -p /opt/scripts`
+    * `cp checknet.sh /opt/scripts/checknet.sh`
+    * `chmod a+x /opt/scripts/checknet.sh`
+    * `crontab -e`
+    * Add `*/5  *  *   *   *  bash`
+    * Exit/save from editor
+7. [CVP](https://github.com/sgjava/cvp/wiki) is a Python based system that takes
    input from video sources such as network cameras, web cams, files, etc. and
    makes intelligent decisions based on analyzing each frame.
     * Follow CVP [install](https://github.com/sgjava/cvp/wiki/Install) directions.
-7. Make copies of linuxroot sd (this will save a huge amount of time). Note that this will only work on similar Mini PC hardware. You
+8. Make copies of linuxroot sd (this will save a huge amount of time). Note that this will only work on similar Mini PC hardware. You
    can also make a base install to revert back to in case you screw it up some how.
    Compress with permissions:
     * `sudo tar -pzcf /home/<username>/linuxroot.tar.gz -C /media/linuxroot .`
@@ -126,9 +135,9 @@ going to use here.
    Extract with permissions:
     * `sudo tar -pzxf /home/<username>/linuxroot.tar.gz -C /media/linuxroot`
         * Change <username> and SDHC location as needed.
-8. If you flashed Finless ROM you can reboot into recovery which will cause PicUntu to boot instead of Android. You will not be able
+9. If you flashed Finless ROM you can reboot into recovery which will cause PicUntu to boot instead of Android. You will not be able
    to get back to Android again without reflashing (pressing the reset button on MK808). Otherwise you should reboot into bootloader
    until you are ready for PicUntu only.
-         
+   
         
     
