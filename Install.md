@@ -116,7 +116,7 @@ going to use here.
       your Mini PC an intelligent camera system.
 6. Add network checking script. Since wifi connections will have connectivity problems for a number of reasons it's
    prudent to monitor the connection from the device. Checking every five minutes will usually be enough for most
-   scenarios. You can go down to every minute resolution with Cron. Using this script has mad my BYOC cameras as or
+   scenarios. You can go down to every minute resolution with Cron. Using this script has made my BYOC cameras as or
    more reliable than my stand alone network cameras.
     * `sudo su -`
     * `wget https://raw.github.com/sgjava/byoc/master/scripts/checknet.sh`
