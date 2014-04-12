@@ -13,17 +13,25 @@ going to use here.
     * Boot up Mini PC with original ROM and configure your Google account
     * Download camera app if your ROM doesn't have one
     * Plug in your camera and take a picture
-    * If that worked then there's a good chance it will work under PicUntu!
-2. Install Finless 1.7 ROM on MK808. If you have another Mini PC model check for Finless on that model (you can skip to step 3, but Finless makes the reboot process easier)
-    * [MK808 "all models" Finless 1.7](http://tabletrepublic.com/forum/mk808/mk808-all-models-finless-1-7-a-4019.html)
-    * Also in the [repo](https://github.com/sgjava/byoc/tree/master/mk808-finless)
-    * Extract zip file on Windows PC and read README FIRST.TXT
-3. Install PicUntu 0.9 RC3    
-    * Follow [Install](PicUntu) directions
-    * When complete reboot into PicUntu using terminal with original ROM or Reboot app in Finless Rom (use bootloader option)
+    * If that worked then there's a good chance it will work under Linux!
+2. Install Finless 1.7 ROM on MK808. If you have another Mini PC model check
+   for Finless on that model (you can skip to step 3, but Finless makes the
+   reboot process easier) For RK3188 devices install a NEOTV ROM.
+    * [MK808 "all models" Finless 1.7](http://www.freaktab.com/showthread.php?3857-MK808-quot-all-models-quot-Finless-1-7)
+    * [NEOTV CROM 1.9 MK802IV Old Wifi,MK809III,UG007B,QC802,Cloudnet Go CR9](http://www.freaktab.com/showthread.php?9365-NEOTV-CROM-1-9-MK802IV-Old-Wifi-MK809III-UG007B-QC802-Cloudnet-Go-CR9)
+    * [Neomode Custom Rom MK802IV / MK809III 2.1 BETA RK3188-T and RK3188](http://www.freaktab.com/showthread.php?10086-Neomode-Custom-Rom-MK802IV-MK809III-2-1-BETA-RK3188-T-and-RK3188)
+    * Pick another compatible ROM for your particular mini PC
+    * Extract zip file on Windows PC and read README FIRST.TXT (if it exists)
+3. Install Ubuntu
+    * My project [Ubuntu Mini](https://github.com/sgjava/ubuntu-mini) will let you build kernels and Ubuntu distribution
+    * [PicUntu](http://home.g8.net)
+    * Some other Ubuntu based distribution.
+    * When complete reboot using terminal with original ROM or Reboot app in Finless Rom (use bootloader option)
+    * If using a RK3188 you have to create an init.d script as detailed in [Flash kernel](https://github.com/sgjava/ubuntu-mini#flash-kernel)
     * Make sure networking is working (ping gateway, etc.)
-4. Test camera under PicUntu
-    * SSH into Mini PC as root/12qwaszx
+4. Test camera
+    * SSH into Mini PC as root/12qwaszx (for PicUntu or whatever user you created)
+    * `sudo apt-get install usbutils`
     * `lsusb`
         * You should see something like:
         <pre><code>Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
