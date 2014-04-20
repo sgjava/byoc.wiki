@@ -132,7 +132,7 @@ going to use here.
     * `cp checknet.sh /opt/scripts/checknet.sh`
     * `chmod a+x /opt/scripts/checknet.sh`
     * `crontab -e`
-    * Add `*/5  *  *   *   *  bash`
+    * Add `*/5  *  *   *   *  bash /opt/scripts/checknet.sh`
     * Exit/save from editor
 7. [CVP](https://github.com/sgjava/cvp/wiki) is a Python based system that takes
    input from video sources such as network cameras, web cams, files, etc. and
