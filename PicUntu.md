@@ -6,7 +6,7 @@ the [files](https://github.com/sgjava/byoc/tree/master/picuntu).
 
 ### Getting Started
 
-PicUntu Linux is a Ubuntu linux distro specifically designed for Mini PC's that use the Rockchip RK3066 Arm processor. The RK3066 is a powerful CPU, with two Cortex A9 cores that can be clocked up to 1.6 Ghz per core. Mini PC's using the RK3066 are generally available at very reasonable prices and are packed with extras. This makes for a very cheap linux webserver that still has alot of CPU left to use.
+PicUntu Linux is a Ubuntu linux distro specifically designed for Mini PC's that use the Rockchip RK3066 Arm processor. The RK3066 is a powerful CPU, with two Cortex A9 cores that can be clocked up to 1.6 Ghz per core. Mini PC's using the RK3066 are generally available at very reasonable prices and are packed with extras. This makes for a very cheap linux webserver that still has a lot of CPU left to use.
 
 ### You Will Need
 
@@ -18,11 +18,11 @@ PicUntu Linux is a Ubuntu linux distro specifically designed for Mini PC's that 
 6. A linux based PC or PC that can be booted into linux via dual boot or Live CD boot.
 7. An internet connection, in order to download the 2 required files to complete this process and also to allow picuntu-da-server.sh to download packages once the Picuntu install is running on your device.
 
-###Creating the linuxroot filesystem using pre-picuntu.sh
+### Creating the linuxroot filesystem using pre-picuntu.sh
 
-This section covers using the pre-picuntu.sh script to create the linuxroot filesystem on your target media. This is the recommended method.
+This section covers using the pre-picuntu.sh script to create the linuxroot file system on your target media. This is the recommended method.
 
-###You will need
+### You will need
 
 1. A MicroSD that is 4 GB or larger in size. Any data that was stored on the MicroSD beforehand will be wiped clean by this process. A larger MicroSD will give you more available space for applications and data post install, but you would likely be surprised how many packages you can install to even a 4 GB MicroSD.
 2. The latest linuxroot .tgz file from the PicUntu site. You may download the image here: http://download.g8.net/picuntu/picuntu-linuxroot-0.9-RC2.2.tgz
@@ -30,9 +30,9 @@ This section covers using the pre-picuntu.sh script to create the linuxroot file
 4. A linux system on a PC that can read/write a MicroSD. This would include a linux install under windows or even a linux VM as long as it can read/write a MicroSD. If you do not have a linux install that meets these requirements, then download the Puppy linux live CD from here and burn the image to a blank CD-R.
 5. 10-15 minutes to complete the steps below.
 
-###Step by Step Instructions
+### Step by Step Instructions
 
-1. Insert the MicroSD you plan to use for the linuxroot filesystem into a reader connected to the system we will be launching linux on.
+1. Insert the MicroSD you plan to use for the linuxroot file system into a reader connected to the system we will be launching linux on.
 2. Launch linux in the appropriate fashion: +Reboot system and select linux boot for a dual boot system +Launch VM in VMware if launching a linux VM +Launch linux from Windows if that is how your distro is launched or +Insert your Puppy linux live CD into your CD/DVD drive and boot the system from the CD.
 3. Once linux boots up, you will need to determine the device name linux is assigning to your MicroSD card. Puppy linux has a mount utility that will show you. Look under USB devices. In my case, it was /dev/sdg. If necessary, type the following from a root terminal session: parted -l
 You should see output resembling the following: 
@@ -96,15 +96,15 @@ The linuxroot tarball is extracted to the selected device.
 
 ![Screen 10](images/screen10.jpg)
 
-The filesystem is synched and the target device is ejected. You can now remove the MicroSD and put it aside.
+The file system is synced and the target device is ejected. You can now remove the MicroSD and put it aside.
 
 ![Screen 11](images/screen11.jpg)
 
-Congratulations, you have created the linuxroot filesystem. One task remains & you will be booting into PicUntu!
+Congratulations, you have created the linuxroot file system. One task remains & you will be booting into PicUntu!
 
 ### Flashing the PicUntu kernel as the Android recovery image
 
-###You will need
+### You will need
 
 1. PicuntuKernelInstaller4.zip, which contains:
   1. Rockchip's RKAndroidTool 1.35 which I have preconfigured to flash PicuntuKernel\recovery.img as the Android recovery image.
@@ -140,7 +140,7 @@ The device should now reboot into bootloader
 
 Congratulations, you have now installed the PicUntu kernel!
 
-###Running picuntu-da-server
+### Running picuntu-da-server
 
 1. Login as root/12qwaszx
 3. Run picuntu-da-server.sh. 
@@ -149,13 +149,13 @@ Congratulations, you have now installed the PicUntu kernel!
 
 Follow the on screen instructions. Choose UG802 if you are running an MK802 III.
 
-###Upgrading your PicUntu installation to RC3
+### Upgrading your PicUntu installation to RC3
 
 * [Supported Network Devices](Network)
 * [PicUntu Compatibility Matrix for Selected RK3066 based Devices](Compatibility)
 * All referenced files can be found in [BYOC project](https://github.com/sgjava/byoc/tree/master/picuntu)
 
-###You Will Need
+### You Will Need
 
 1. The RC3 modules tarball, available here: http://download.g8.net/picuntu/modules-3.0.8-alok-RC3.tgz
 2. The PicuntuRC3KernelInstaller archive, which contains all 3 RC3 kernels, the RC2 kernel and a stock Android recovery image as well.
@@ -165,7 +165,7 @@ Follow the on screen instructions. Choose UG802 if you are running an MK802 III.
 6. A Desktop PC (preferably) Running Windows XP or higher.
 7. An OTG cable as appropriate for your device. The MK808 uses a USB A to mini USB cable, while the UG802 and MK802 III use a USB A to micro USB cable.
 
-###Step by Step Instructions
+### Step by Step Instructions
 
 1. Boot up PicUntu RC2 and launch your internet browser. Download the modules file from the link listed above. Either save it directly to the / folder or copy it to / after downloading.
 2. Launch a Terminal session, running as root.
@@ -182,7 +182,7 @@ sync</code></pre>
 7. Now that you have installed the RC3 kernel, let's boot into it. Power the system up, it will go into Android. Open up an Android terminal session. Type the following commands:
 <pre><code>su reboot
 recovery</code></pre>
-8. The system will now boot into the RC3 kernel. Login as root/12qwaszx. Launch a terminal session. Type the following commands:
+8. The system will now boot into the RC3 kernel. Login as **root/12qwaszx**. Launch a terminal session. Type the following commands:
 <pre><code>depmod -a
 echo 0 > /proc/sys/kernel/hung_task_timeout_secs</code></pre>
 9. Now reboot the system to Android and then back to PicUntu. Congratulations, you have now completed all the required steps. PicUntu 0.9 RC3 and it's required modules are now installed and registered. The remaining steps are optional. They involve installing cpufreq support and a utility called conky that can display your CPU utilization in real time.
@@ -191,11 +191,11 @@ echo 0 > /proc/sys/kernel/hung_task_timeout_secs</code></pre>
 11. (optional and if using GUI) Now, download and install the conky system monitor from the repository, then launch it.
 <pre><code>apt-get install conky conky -d</code></pre>
 
-###Tips/Warning
+### Tips/Warning
 
 If you have added any modules to PicUntu RC2 - they will NOT work in RC3, you will need to let Alok know, what specific module you have compiled. Either, he can compile them for you, or you would need to recompile them with the new source, or /proc/config.gz
 
-1. Note: Despite the warnings below regarding potential overheating of your CPU with the cpufrequtils installed, several people who have installiied RC3 (including myself) report that the cores are still never exceeding 1.2 Ghz per core. The cpufrequtils will allow you to set a minimum and maximum clock rate, but setting the minimum above 1.2 Ghz, simply results in a speed of 1.2 Ghz. The following comments and example cpufrequtil commands were posted by Alok when the RC3 kernels and modules were posted.
+1. Note: Despite the warnings below regarding potential overheating of your CPU with the cpufrequtils installed, several people who have uninstalled RC3 (including myself) report that the cores are still never exceeding 1.2 Ghz per core. The cpufrequtils will allow you to set a minimum and maximum clock rate, but setting the minimum above 1.2 Ghz, simply results in a speed of 1.2 Ghz. The following comments and example cpufrequtil commands were posted by Alok when the RC3 kernels and modules were posted.
 2. The default cpufreq governor is set to PERFORMANCE - which means, it would try to run at 1.6GHz. At this speed, without heatsink - your device can very quickly run up to very high temperatures... This is very true !!!
 3. Keep an eye out for system temperature with (in degree celcius)
 <pre><code>cat /sys/module/tsadc/parameters/temp* | cut -d " " -f1,2</code></pre>
